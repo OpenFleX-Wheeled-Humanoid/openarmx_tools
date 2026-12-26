@@ -73,7 +73,7 @@ For details, see [LICENSE_CN.md](LICENSE_CN.md) or visit: http://creativecommons
 
 | Contact           | Information                                                                                                  |
 | ----------------- | ------------------------------------------------------------------------------------------------------------ |
-| 📧 Email          | [openarmrobot@gmail.com](mailto:openarmrobot@gmail.com)                                                      |
+| 📧 Email          | [wangxunyue1@163.com](mailto:wangxunyue1@163.com)                                                      |
 | 📱 Phone / WeChat | +86-17746530375                                                                                              |
 | 🌐 Website        | [https://openarmx.com/](https://openarmx.com/)                                                               |
 | 📍 Address        | Huacheng Machinery Plant, No.11 Xinye 8th Street, West Area, Tianjin Economic-Technological Development Area |
